@@ -24,7 +24,7 @@ export const STEPS = Object.freeze([
   {
     group: 0, beat: 0, dur: 3, req: 0, tok: 26.6, calls: 0, files: 0, t: 0, tag: 'Brief',
     title: 'The task enters the sandbox; the rubric does not.',
-    body: 'The July books lock at 18:00 on 5 August. Six draft entries, D01 to D06, remain unposted, and each must be accepted, replaced or rejected, with its statement effect. A full check is estimated at 18 hours; the one independent reviewer has 12.',
+    body: 'The July books lock at 18:00 on 5 August. Six draft entries, D01 to D06, remain unposted, and each must be accepted, replaced or rejected, with its statement effect. A full review needs 16 hours; the one independent reviewer has 12.',
     facts: [
       ["Received", "55 documents: ledgers, valuations, policies and letters"],
       ["Required", "One Word report and one Excel workbook"],

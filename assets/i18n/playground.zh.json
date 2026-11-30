@@ -43,7 +43,7 @@
   "Bash · exit 1": "Bash · 退出码 1",
   "42 号备忘稿 · 8 月 4 日": "42 号备忘稿 · 8 月 4 日",
   "The task enters the sandbox; the rubric does not.": "任务进入沙箱，评分细则不进入。",
-  "The July books lock at 18:00 on 5 August. Six draft entries, D01 to D06, remain unposted, and each must be accepted, replaced or rejected, with its statement effect. A full check is estimated at 18 hours; the one independent reviewer has 12.": "七月账务将于 8 月 5 日 18:00 锁账。D01 至 D06 六条待入账意见尚未过账，每条都须裁定接受、替换或拒绝，并算清报表影响。逐项复核预计需要 18 小时，而唯一的独立复核人只有 12 小时工时。",
+  "The July books lock at 18:00 on 5 August. Six draft entries, D01 to D06, remain unposted, and each must be accepted, replaced or rejected, with its statement effect. A full review needs 16 hours; the one independent reviewer has 12.": "七月账务将于 8 月 5 日 18:00 锁账。D01 至 D06 六条待入账意见尚未过账，每条都须裁定接受、替换或拒绝，并算清报表影响。完整复核需要 16 小时，而唯一的独立复核人只有 12 小时工时。",
   "The agent works without seeing how it will be judged.": "智能体在不了解评判标准的情况下开展工作。",
   "It surveys the folder before reading anything.": "读取资料之前，先勘查目录。",
   "The first response carries two tool calls: list the inputs and create the output folder.": "第一次响应包含两个工具调用：列出输入文件，创建输出目录。",
